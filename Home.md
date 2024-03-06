@@ -5,6 +5,7 @@ Here is text
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
+![](https://github.com/DungVu2011/tallerdimension/blob/main/5irvpm.jpg)
 ## Heading 2
 
 | **Information type** | **Description** |
@@ -16,5 +17,6 @@ Here is text
 
 ### Heading 3
 
-
 Welcome to the tallerdimension wiki!
+
+[dungvuhn02@gmail.com](mailto:dungvuhn02@gmail.com)
