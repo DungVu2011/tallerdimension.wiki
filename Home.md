@@ -1,7 +1,7 @@
 # Table of Contents
 1. [What is smokepatch?](#heading-1)
 2. [What is Football Life 24?](#heading-2)
-
+3. [Main Changes for FL24](#heading-3)
 
 
 # What is smokepatch?
@@ -63,7 +63,7 @@ creating kits consumes time, so the updated kits are applied gradually in every 
 ------------------------------------------------
 ------------------------------------------------
 
-FL24 Main Changes:
+### FL24 Main Changes:
 
 - updated the database for the new season 2023/24
 - updated the gameplay
