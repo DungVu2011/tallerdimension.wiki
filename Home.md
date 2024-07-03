@@ -58,7 +58,7 @@ creating kits consumes time, so the updated kits are applied gradually in every 
 
 * ML and BL started with the previous FL24 version can continue after installing this update
 * A new edit file will be installed, export any custom edits before updating, then import after installing the update.
-* This will update any version of Football Life 2024 to v2
+* This will update **any version** of Football Life 2024 to v2
 
 ------------------------------------------------
 ------------------------------------------------
@@ -73,6 +73,8 @@ FL24 Main Changes:
 * The menu is available for 18 preinstalled languages out of the box.
 * Installed separately, does not require anything else.
 
+------------------------------------------------
+------------------------------------------------
 
 #### Details
 
