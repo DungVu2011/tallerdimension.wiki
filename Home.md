@@ -23,7 +23,7 @@ The name comes from "Smoke's Patch," with "Smoke" being a nickname for Fadi (aka
 
 SP Football Life is an experimental project that aims to continue the legacy of traditional career modes found in Pro Evolution Soccer **(PES)**, in tandem with modern fluid gameplay and graphics engine from PES 2021.
 
-Football Life is a term that is used to describe PES career modes, which include two main career mode options: Master League and Become a Legend.
+Football Life is a term used to describe PES career modes, which include two main career mode options: Master League and Become a Legend.
 
 ------------------------------------------------
 update v2 main changes:
