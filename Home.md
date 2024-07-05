@@ -1,8 +1,8 @@
 # Table of Contents
 1. [What is smokepatch?](#heading-1)
-2. [What is Football Life 24?](#heading-2)
-3. [Main Changes for FL24](#heading-3)
-4. [Miscealaneous](#heading-4)
+2. [What is Football Life 24?](#heading-1)
+3. [Main Changes for FL24](#heading-1)
+4. [Miscealaneous](#heading-1)
 
 # What is smokepatch?
 
@@ -14,7 +14,7 @@ The name comes from "Smoke's Patch," with "Smoke" being a nickname for Fadi (aka
 
 
 ![](https://cdn2.steamgriddb.com/grid/c70e1dc3ec64c90e1f0355229448135d.jpg)
-## What is Football Life 24?
+# What is Football Life 24?
 
 SP Football Life is an experimental project that aims to continue the legacy of traditional career modes found in Pro Evolution Soccer **(PES)**, in tandem with modern fluid gameplay and graphics engine from PES 2021.
 
@@ -57,7 +57,7 @@ Due to time constraints, updated kits will be gradually implemented in each upda
 ------------------------------------------------
 ------------------------------------------------
 
-### FL24 Main Changes:
+# FL24 Main Changes:
 
 - updated the database for the new season 2023/24
 - updated the gameplay
@@ -70,7 +70,7 @@ Due to time constraints, updated kits will be gradually implemented in each upda
 ------------------------------------------------
 ------------------------------------------------
 
-#### Details
+# Details
 
 **Database**
 
