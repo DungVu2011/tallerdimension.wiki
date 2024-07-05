@@ -108,19 +108,11 @@ Football Life does not include any real faces (except for ML managers), due to l
 
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=cgCZ-MHyOpU">
-         <img src="https://img.youtube.com/vi/cgCZ-MHyOpU/0.jpg" style="width:100%;">
+      <a href="https://youtu.be/EdpPWsdPHSk">
+         <img src="https://img.youtube.com/vi/EdpPWsdPHSk/hqdefault.jpg" style="width:100%;">
       </a>
 </div>
 
-* 1. 1. 1. 
-1. 
-1. 
-
-> text for a quote 
-
-### Heading 3
-
-Welcome to the tallerdimension wiki!
+> kkk
 
 [dungvuhn02@gmail.com](mailto:dungvuhn02@gmail.com)
