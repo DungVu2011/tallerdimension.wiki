@@ -2,7 +2,7 @@
 1. [What is smokepatch?](#heading-1)
 2. [What is Football Life 24?](#heading-1)
 3. [Main Changes for FL24](#heading-1)
-4. [Miscealaneous](#heading-1)
+4. [Miscellaneous](#heading-1)
 
 # What is smokepatch?
 
